@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>El genio maligno — El cuadrado diminuto</title>
+<meta name="description" content="Del apadrinaje y su método de pensamiento">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,700;1,6..72,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="masthead small">
+  <div class="wrap"><div class="topbar"><span>El cuadrado diminuto</span><a href="../index.html">Inicio</a></div></div>
+</header>
+
+<main id="contenido" class="wrap">
+  <a class="back" href="../index.html">← Todos los artículos</a>
+  <article>
+    <header class="post-head">
+      <p class="byline">Kariah Betelz</p>
+      <h1 class="post-title">El genio maligno</h1>
+      <p class="dek">Del apadrinaje y su método de pensamiento</p>
+      <div class="meta-row"><time datetime="2026-12-02">2 de diciembre, 2026</time><span>Manifiesto</span></div>
+    </header>
+
+    <div class="post-body">
+      <p class="verse">«Si el genio maligno me engaña; y que me engañe cuanto quiera, él no podrá nunca hacer que yo no sea nada mientras que yo piense ser algo.»</p>
+      <p class="verse">Me apadrina Descartes, René Descartes.</p>
+      <p class="verse">Aquella noche cuyas meditaciones metafísicas \\imprimían en mí su semejanza//, me habría convertido en seguidora de su intelecto, y me dejé llevar por su discurso.</p>
+      <blockquote><p>En aquellas meditaciones no ocurría solo metacognición, sino un nacimiento de una obra de pensamiento que dio lugar a mi apadrinaje, cuyas ideas las exploro actualmente.</p></blockquote>
+      <p class="verse">Llevo un tiempo con vacilaciones; mi mente extrapolando una y otra vez los mismos desenlaces, con distintos tonos y matices, claro, pero sigue teniendo el mismo fin.</p>
+      <p class="verse">He intentando definirme, y no me defino, y el hecho de que esté soltando nuevamente algo que depende de mí me revela que aún no he logrado la permutación designada. </p>
+      <blockquote><p>Haber aceptado el apadrinaje es haber aceptado esa forma de procesar el entorno, tan cruel y cruda, tan en primera persona, donde la realidad se crea según la pienso.</p></blockquote>
+      <p class="verse">No somos el centro, pero todo parte de ahí, del ombligo.</p>
+      <p class="verse">René Descartes era matemático, científico, con una visión del mundo regida por lo esquemático, lo tangible, lo que puede representarse en el plano. Aprendo de coordenadas, de cómo piensa una máquina, mientras pienso en cómo puedo definir lo que soy. Definirme por coordenadas me indica que soy un punto en el plano, con desplazamientos y consumo de energía. Lavosier la describía como un flujo, y se lo cuestionaron hasta definir la energía como aquel señor de pelo enmarañado que ni siquiera debo mencionar.  </p>
+      <blockquote><p>La cosa es que definen, definen y definen. Suben, bajan. Quitan, ponen. Muestran, no muestran.</p></blockquote>
+      <p class="verse">Y aun así, con tantos datos sobre mi trayectoria, no me defino, pero el genio maligno insiste en su definición.</p>
+      <p class="close-line">Continúo la obra, En la casa azul vive un bot. Espero que para cuando la termine, todo tenga sentido y me defina.
+</p>
+      <!-- Cita destacada: <blockquote><p>«Si (el genio maligno] me engaña; y que me engañe cuanto quiera, él no podrá nunca hacer que yo no sea nada mientras que yo piense ser algo».</p></blockquote> -->
+      <!-- Imagen: <figure><div class="frame"><img src="../assets/archivo.png" alt="DESCRIPCIÓN"></div><figcaption>Pie</figcaption></figure> -->
+    </div>
+  </article>
+
+  <nav class="pager" aria-label="Más artículos">
+    <a href="ARTICULO-ANTERIOR.html">← Título del artículo anterior</a>
+  </nav>
+</main>
+
+<footer><div class="wrap">© 2026 Kariah Betelz</div></footer>
+</body>
+</html>
